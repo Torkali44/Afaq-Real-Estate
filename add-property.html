@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أفاق العقارية | أضف عقارك</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-building text-gold"></i>
+                أفاق <span class="text-gold">العقارية</span>
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="properties.html">عقاراتنا</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="add-property.html" class="active btn btn-secondary"
+                        style="padding: 0.5rem 1.5rem; font-size: 0.9rem; color: var(--white);">أضف عقارك</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="section-header" style="padding-top: 150px; margin-bottom: 2rem;">
+        <h2>أضف عقارك معنا</h2>
+        <p>وتيح لك أفاق العقارية الوصول إلى آلاف المشترين المحتملين</p>
+    </header>
+
+    <!-- Add Property Form -->
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container" style="max-width: 800px;">
+            <form class="property-card" style="padding: 3rem;">
+
+                <h3 style="margin-bottom: 2rem; border-bottom: 2px solid var(--light-gray); padding-bottom: 1rem;">
+                    تفاصيل العقار</h3>
+
+                <div class="form-group">
+                    <label>عنوان الإعلان</label>
+                    <input type="text" class="form-control" placeholder="مثال: فيلا للبيع في حي الياسمين">
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label>نوع العقار</label>
+                        <select class="form-control">
+                            <option>فيلا</option>
+                            <option>شقة</option>
+                            <option>أرض</option>
+                            <option>عمارة</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>السعر المطلوب (ر.س)</label>
+                        <input type="number" class="form-control" placeholder="0">
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label>المدينة</label>
+                        <select class="form-control">
+                            <option>الرياض</option>
+                            <option>جدة</option>
+                            <option>الدمام</option>
+                            <option>مكة المكرمة</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>الحي</label>
+                        <input type="text" class="form-control" placeholder="اسم الحي">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>الوصف</label>
+                    <textarea class="form-control" rows="5" placeholder="اكتب وصفاً تفصيلياً للعقار..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>صور العقار</label>
+                    <div
+                        style="border: 2px dashed #cbd5e1; padding: 2rem; text-align: center; border-radius: 8px; cursor: pointer; background-color: #f8fafc;">
+                        <i class="fas fa-cloud-upload-alt"
+                            style="font-size: 2rem; color: var(--text-light); margin-bottom: 1rem;"></i>
+                        <p>اضغط هنا لرفع الصور أو قم بسحبها وإفلاتها</p>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 2rem; border-bottom: 2px solid var(--light-gray); padding-bottom: 1rem;">
+                    معلومات التواصل</h3>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label>الاسم</label>
+                        <input type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>رقم الجوال</label>
+                        <input type="tel" class="form-control">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">إرسال
+                    عقاري</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>أفاق <span class="text-gold">العقارية</span></h3>
+                <p>نعدك بتجربة عقارية استثنائية مبنية على الشفافية والمصداقية.</p>
+            </div>
+            <div class="footer-col">
+                <h4>روابط مهمة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="properties.html">عقاراتنا</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><i class="fas fa-phone text-gold" style="margin-left: 10px;"></i> 920000000</li>
+                    <li><i class="fas fa-envelope text-gold" style="margin-left: 10px;"></i> info@afaq-re.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 أفاق العقارية. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

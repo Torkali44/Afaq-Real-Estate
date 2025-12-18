@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أفاق العقارية | بيت أحلامك بانتظارك</title>
+    <meta name="description"
+        content="أفاق العقارية - وجهتك الأولى للعثور على عقارات فاخرة، فلل، شقق، وأراضي في المملكة العربية السعودية.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-building text-gold"></i>
+                أفاق <span class="text-gold">العقارية</span>
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="properties.html">عقاراتنا</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="add-property.html" class="btn btn-secondary"
+                        style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">أضف عقارك</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="854325-hd_1280_720_25fps.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up">استثمر في مستقبلك <br><span class="text-gold">امتلك منزل أحلامك اليوم</span></h1>
+            <p class="fade-in-up" style="animation-delay: 0.2s;">نقدم لك خيارات عقارية فاخرة تناسب ذوقك واحتياجاتك في
+                أرقى أحياء المملكة.</p>
+
+            <!-- Search Box -->
+            <div class="search-box fade-in-up" style="animation-delay: 0.4s;">
+                <div class="search-field">
+                    <label>المدينة / الحي</label>
+                    <input type="text" placeholder="مثال: الرياض، حي النرجس">
+                </div>
+                <div class="search-field">
+                    <label>نوع العقار</label>
+                    <select>
+                        <option value="">الكل</option>
+                        <option value="villa">فيلا</option>
+                        <option value="apartment">شقة</option>
+                        <option value="land">أرض</option>
+                        <option value="commercial">تجاري</option>
+                        <option value="resort">استراحة</option>
+                    </select>
+                </div>
+                <div class="search-field">
+                    <label>نطاق السعر</label>
+                    <select>
+                        <option value="">أي سعر</option>
+                        <option value="1">أقل من مليون</option>
+                        <option value="2">1 - 3 مليون</option>
+                        <option value="3">أكثر من 3 مليون</option>
+                    </select>
+                </div>
+                <button class="search-btn"><i class="fas fa-search"></i> ابحث</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Properties Section (Featured) -->
+    <section id="properties" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>عقارات مميزة</h2>
+                <p>تصفح خياراتنا المختارة بعناية لأجلك</p>
+            </div>
+
+            <div class="properties-grid" id="properties-grid">
+                <!-- To be populated by JS -->
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="properties.html" class="btn btn-primary">عرض جميع العقارات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section-padding stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-users-cog"></i>
+                    <h3>+15</h3>
+                    <p>سنة خبرة</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-home"></i>
+                    <h3>+1200</h3>
+                    <p>عقار تم بيعه</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-smile"></i>
+                    <h3>+98%</h3>
+                    <p>عملاء راضون</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-award"></i>
+                    <h3>12</h3>
+                    <p>جائزة تميز</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding" style="background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-header">
+                <h2>لماذا تختار أفاق العقارية؟</h2>
+            </div>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; align-items: center;">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="مكتب عقاري" style="box-shadow: var(--shadow-lg);">
+                </div>
+                <div>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">شريكك الموثوق في عالم العقار</h3>
+                    <p style="color: #64748b; margin-bottom: 1.5rem; font-size: 1.1rem;">
+                        نحن في أفاق العقارية نؤمن بأن العقار ليس مجرد جدران، بل هو استثمار في الحياة. فريقنا من الخبراء
+                        جاهز لمساعدتك في كل خطوة، بدءاً من البحث وحتى استلام المفتاح.
+                    </p>
+                    <ul style="margin-bottom: 2rem;">
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle text-gold"
+                                style="margin-left: 10px;"></i> استشارات عقارية مجانية</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle text-gold"
+                                style="margin-left: 10px;"></i> تسويق احترافي لعقارك</li>
+                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle text-gold"
+                                style="margin-left: 10px;"></i> إجراءات قانونية مضمونة</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary">اقرأ المزيد عنا</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-padding cta-section">
+        <div class="container cta-content">
+            <h2>هل لديك عقار تود بيعه؟</h2>
+            <p>انضم لقائمة عملائنا المميزين ودعنا نتكفل ببيع عقارك بأفضل سعر وفي أسرع وقت.</p>
+            <a href="add-property.html" class="btn btn-primary"
+                style="background-color: var(--primary-color); border-color: var(--primary-color);">أضف عقارك مجاناً</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>أفاق <span class="text-gold">العقارية</span></h3>
+                <p>نعدك بتجربة عقارية استثنائية مبنية على الشفافية والمصداقية.</p>
+                <div style="margin-top: 1.5rem;">
+                    <a href="#" style="color: var(--white); margin-left: 1rem;"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" style="color: var(--white); margin-left: 1rem;"><i
+                            class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" style="color: var(--white);"><i class="fab fa-linkedin fa-lg"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط مهمة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="properties.html">عقارات للبيع</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="add-property.html">اضف عقارك</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><i class="fas fa-phone text-gold" style="margin-left: 10px;"></i> 920000000</li>
+                    <li><i class="fas fa-envelope text-gold" style="margin-left: 10px;"></i> info@afaq-re.com</li>
+                    <li><i class="fas fa-map-marker-alt text-gold" style="margin-left: 10px;"></i> طريق العليا، الرياض
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 أفاق العقارية. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/966500000000" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
